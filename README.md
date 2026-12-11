@@ -1,85 +1,85 @@
 <div align="center">
 
 <a href="https://ramontale.com/">
-  <img src="./assets/banner.svg" alt="Ramon Tale — Ramontale.com" width="100%" />
+  <img src="./assets/pixel-banner.svg" alt="Ramon Tale — Ramontale.com 8-Bit HQ" width="100%" />
 </a>
+
+<br/><br/>
+
+<a href="https://ramontale.com/"><img src="./assets/btn-web.svg" height="38" alt="RAMONTALE.COM" /></a>&nbsp;
+<a href="https://www.youtube.com/@RamonTale"><img src="./assets/btn-yt.svg" height="38" alt="YOUTUBE" /></a>&nbsp;
+<a href="https://www.youtube.com/@Ramontaleai"><img src="./assets/btn-yt-ai.svg" height="38" alt="YOUTUBE AI" /></a>&nbsp;
+<a href="https://www.aparat.com/ramontale"><img src="./assets/btn-aparat.svg" height="38" alt="APARAT" /></a>&nbsp;
+<a href="https://ble.ir/Ramontaleco"><img src="./assets/btn-bale.svg" height="38" alt="BALE" /></a>
+
+</div>
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-ramontale.com-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ramontale.com/)
-[![YouTube](https://img.shields.io/badge/YouTube-@RamonTale-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RamonTale)
-[![YouTube AI](https://img.shields.io/badge/YouTube_AI-@Ramontaleai-0D9488?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Ramontaleai)
-[![Aparat](https://img.shields.io/badge/Aparat-ramontale-ED145B?style=for-the-badge&logo=aparat&logoColor=white)](https://www.aparat.com/ramontale)
-[![Bale](https://img.shields.io/badge/Bale-@Ramontaleco-10B981?style=for-the-badge&logo=messenger&logoColor=white)](https://ble.ir/Ramontaleco)
+<img src="./assets/pixel-divider.svg" width="100%" alt="" />
 
-</div>
+<br/>
 
----
+<img src="./assets/hdr-about.svg" alt="01 // PLAYER PROFILE" width="100%" />
 
-### 👋 About Me
+<br/>
 
-<img src="./assets/ramon-avatar.png" alt="Ramon Tale" width="165" align="right" />
+<img src="./assets/ramon-pixel-card.png" alt="P1: Ramon Tale" width="205" align="right" />
 
-**Ramon Tale (رامون طالع)** — Founder of **[Ramontale.com](https://ramontale.com/)** (*مدرسه رامون طالع*), digital business builder, and educator focused on helping creators and the next generation build practical skills in technology, AI, and online business.
+**`PLAYER 1`** — **Ramon Tale (رامون طالع)**  
+Founder of **[Ramontale.com](https://ramontale.com/)** (*مدرسه رامون طالع*), digital business builder, and educator helping creators and the next generation build practical skills in AI, code, and online products.
 
 > *"From MBA to the real-world market, one thing is clear to me: success isn't luck — it's built. Building takes time, and I'm here to help especially young builders start creating with awareness, courage, and the right mindset."*
 
-- 🤖 **AI & Automation:** Building AI Agents, chatbots, automated publishing pipelines (Web, Telegram, X), AI character animation, and **Vibe Coding** software workflows
-- 🌐 **Web & SEO Engineering:** WordPress & Elementor architectures, UI/UX design, Technical & Content SEO, custom integrations, OTP auth, and e-commerce systems
-- 🎮 **Game Development:** No-code & **Unity** game development powered by AI-assisted workflows
-- 🎬 **YouTube & Creator Growth:** Multi-channel monetization, faceless & AI channels, YouTube SEO, scripting, and analytics
+* **`[AI & AUTOMATION]`** — AI Agents, chatbots, automated publishing pipelines (Web, Telegram, X), AI character animation & **Vibe Coding** software workflows
+* **`[WEB & SEO]`** — WordPress & Elementor architectures, UI/UX design, Technical & Content SEO, custom integrations, OTP auth & e-commerce systems
+* **`[GAME DEV]`** — No-code & **Unity** game development powered by AI-assisted workflows
+* **`[YOUTUBE GROWTH]`** — Multi-channel monetization, faceless & AI channels, YouTube SEO, scripting & analytics
 
 <br clear="right"/>
 
----
+<br/>
 
-### 🎓 Specialized Schools & Core Focus
+<img src="./assets/hdr-schools.svg" alt="02 // SKILL TREES & SCHOOLS" width="100%" />
 
-| Pillar | Focus Areas | Explore |
+<br/>
+
+| Tree | Focus & Quests | Portal |
 | :--- | :--- | :---: |
-| 🤖 **AI School** (*مدرسه هوش مصنوعی*) | AI Agents, automation workflows, prompt engineering, AI animation & monetization | [View School](https://ramontale.com/courses/ai/) |
-| 🌐 **Web Design School** (*مدرسه وب*) | Project-based WordPress, Elementor, UI/UX, Technical SEO & custom web systems | [View School](https://ramontale.com/courses/project-based-web-based-education-school/) |
-| 🎬 **YouTube School** (*مدرسه یوتیوب*) | Channel strategy, YouTube SEO, faceless/AI workflows, Playables & monetization | [View School](https://ramontale.com/courses/youtube/) |
-| 🎮 **Game Dev School** (*مدرسه بازی‌سازی*) | Unity, no-code game creation & connecting Unity with AI | [View School](https://ramontale.com/courses/game-development/) |
+| **`AI SCHOOL`** (*مدرسه هوش مصنوعی*) | AI Agents, automation workflows, prompt engineering, AI animation & monetization | [ENTER →](https://ramontale.com/courses/ai/) |
+| **`WEB SCHOOL`** (*مدرسه وب*) | Project-based WordPress, Elementor, UI/UX, Technical SEO & custom web systems | [ENTER →](https://ramontale.com/courses/project-based-web-based-education-school/) |
+| **`YOUTUBE SCHOOL`** (*مدرسه یوتیوب*) | Channel strategy, YouTube SEO, faceless/AI workflows, Playables & monetization | [ENTER →](https://ramontale.com/courses/youtube/) |
+| **`GAME DEV SCHOOL`** (*مدرسه بازی‌سازی*) | Unity, no-code game creation & connecting Unity with AI | [ENTER →](https://ramontale.com/courses/game-development/) |
 
----
+**Bonus Quests & Tools on Ramontale.com:**
+* 🎮 **[Free Courses](https://ramontale.com/course-category/free/)** — Beginner AI, AI Agents, Faceless YouTube, WordPress & Elementor, Blender, Character Animator, Digital Marketing
+* 📊 **[YouTube Channel Analyzer](https://ramontale.com/youtube-analyzer/)** · **[Monetization Checker](https://ramontale.com/yt/)** · **[Title Generator](https://ramontale.com/title-generator/)**
+* 🎯 **[YouTube SEO Bootcamp](https://ramontale.com/bootcamp/)** · **[Ramontale TV](https://ramontale.com/tv/)** · **[Consulting & Services](https://ramontale.com/service)**
 
-### 🛠️ Tools, Programs & Resources
+<br/>
 
-- 🚀 **[Free Courses](https://ramontale.com/course-category/free/)** — Beginner AI, AI Agents, Faceless YouTube, WordPress & Elementor, Blender, Character Animator, Digital Marketing
-- 📊 **[YouTube Channel Analyzer](https://ramontale.com/youtube-analyzer/)** • **[Monetization Checker](https://ramontale.com/yt/)** • **[Title Generator](https://ramontale.com/title-generator/)**
-- 🎯 **[YouTube SEO Bootcamp](https://ramontale.com/bootcamp/)** & **[Ramontale TV](https://ramontale.com/tv/)**
-- 💼 **[Services & Specialized Consulting](https://ramontale.com/service)** — AI automation, web development, SEO, brand strategy & mentoring
+<img src="./assets/hdr-stack.svg" alt="03 // INVENTORY & TECH STACK" width="100%" />
 
----
+<br/>
 
-### 🧰 Core Stack & Domains
-
-<div align="left">
-
-![AI Agents](https://img.shields.io/badge/AI_Agents-0F172A?style=flat-square&logo=probot&logoColor=white)
-![Vibe Coding](https://img.shields.io/badge/Vibe_Coding-DC2626?style=flat-square&logo=githubcopilot&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
-![Technical SEO](https://img.shields.io/badge/Technical_SEO-0D9488?style=flat-square&logo=google&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
-![YouTube SEO](https://img.shields.io/badge/YouTube_SEO-FF0000?style=flat-square&logo=youtube&logoColor=white)
-
+<div align="center">
+  <img src="./assets/pixel-stack.svg" alt="Inventory & Tech Stack" width="100%" />
 </div>
 
----
+<br/>
 
-### 📡 Channels & Contact
+<img src="./assets/hdr-connect.svg" alt="04 // PORTALS & CHANNELS" width="100%" />
 
-| Channel | Link |
+<br/>
+
+| Portal | Handle / Endpoint |
 | :--- | :--- |
-| 🌍 Official Website | [ramontale.com](https://ramontale.com/) |
-| 🎥 Main YouTube | [@RamonTale](https://www.youtube.com/@RamonTale) |
-| 🤖 AI YouTube | [@Ramontaleai](https://www.youtube.com/@Ramontaleai) |
-| 📈 YouTube Education | [@ramontaleyoutube](https://www.youtube.com/@ramontaleyoutube) |
-| 🎮 Game Dev YouTube | [@ramontalegame](https://www.youtube.com/@ramontalegame) |
-| 💻 Web Dev YouTube | [@ramontalewd](https://www.youtube.com/@ramontalewd) |
-| 📺 Aparat | [aparat.com/ramontale](https://www.aparat.com/ramontale) |
-| 💬 Bale Messenger | [@Ramontaleco](https://ble.ir/Ramontaleco) |
-| 📞 Support & Contact | [ramontale.com/contact-me](https://ramontale.com/contact-me/) |
+| **`WEBSITE`** | [ramontale.com](https://ramontale.com/) |
+| **`YOUTUBE MAIN`** | [@RamonTale](https://www.youtube.com/@RamonTale) |
+| **`YOUTUBE AI`** | [@Ramontaleai](https://www.youtube.com/@Ramontaleai) |
+| **`YOUTUBE EDU`** | [@ramontaleyoutube](https://www.youtube.com/@ramontaleyoutube) |
+| **`YOUTUBE GAME`** | [@ramontalegame](https://www.youtube.com/@ramontalegame) |
+| **`YOUTUBE WEB`** | [@ramontalewd](https://www.youtube.com/@ramontalewd) |
+| **`APARAT`** | [aparat.com/ramontale](https://www.aparat.com/ramontale) |
+| **`BALE`** | [@Ramontaleco](https://ble.ir/Ramontaleco) |
+| **`CONTACT`** | [ramontale.com/contact-me](https://ramontale.com/contact-me/) |
